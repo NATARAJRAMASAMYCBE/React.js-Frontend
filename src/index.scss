@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+$primary: #6366f1;
+
+.custom-btn {
+	background: $primary;
+	padding: 10px 20px;
+	border-radius: 8px;
+}
